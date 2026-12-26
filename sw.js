@@ -1,5 +1,5 @@
 // low: cache para uso offline. Troque VERSION a cada atualização do app.
-const VERSION='low-v7';
+const VERSION='low-v8';
 const SHELL=['./','index.html','manifest.webmanifest','apple-touch-icon.png','icon-192.png','icon-512.png'];
 
 self.addEventListener('install',e=>{
