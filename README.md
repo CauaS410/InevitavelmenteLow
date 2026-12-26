@@ -1,183 +1,138 @@
 <div align="center">
 
-# Meu Treino
+# low
 
-**Diário de treino para o celular: musculação, cardio, água, dieta e peso em um só lugar.**
+**O low é inevitável.**
 
-Sem cadastro, sem servidor, sem instalar nada. É só abrir o link.
+Diário de treino para o celular: musculação, cardio, água, dieta e peso em um só lugar.<br>
+Sem cadastro e sem servidor. É só abrir o link.
 
-![Feito com](https://img.shields.io/badge/feito%20com-HTML%20%2B%20CSS%20%2B%20JS-ff6b97?style=flat-square)
-![Sem dependências](https://img.shields.io/badge/depend%C3%AAncias-nenhuma-47c783?style=flat-square)
-![Dados salvos no aparelho](https://img.shields.io/badge/dados-salvos%20no%20aparelho-5bb8ff?style=flat-square)
-![Português](https://img.shields.io/badge/idioma-PT--BR-ffb07a?style=flat-square)
+### [Abrir o app](https://cauas410.github.io/InevitavelmenteLow/)
 
-**[Abrir o app](https://cauas410.github.io/InevitavelmenteLow/)**
+<br>
+
+<img src="treino.png" width="200" alt="Aba Treino">
+<img src="evolucao.png" width="200" alt="Evolução de um exercício">
+<img src="cardio.png" width="200" alt="Cardio">
 
 </div>
 
-<br>
+---
+
+[Treino](#treino) · [Evolução](#evolução) · [Água](#água) · [Aba Mais](#aba-mais) · [Instalar](#instalar-no-celular) · [Seus dados](#seus-dados) · [Para quem programa](#para-quem-programa)
+
+## Treino
+
+Push, Pull, Legs, Upper e Lower já vêm montados. Você pode editar, apagar e criar outros, do zero ou a partir de um modelo.
+
+### Tipos de série
+
+Cada tipo tem a sua cor, para bater o olho e saber o que está anotando.
+
+| Cor | Tipo |
+| :---: | --- |
+| 🟡 | Aquecimento |
+| 🔵 | Preparatória |
+| 🟢 | Trabalho |
+| 🔴 | Drop set |
+| 🟣 | Back-off |
 
 <div align="center">
-<img src="treino.png" width="190" alt="Aba Treino">
-<img src="evolucao.png" width="190" alt="Evolução de um exercício">
-<img src="cardio.png" width="190" alt="Aba Cardio">
+<img src="series.png" width="240" alt="Séries com uma cor para cada tipo">
 </div>
 
-<br>
+### Durante o treino
 
-## Sobre
+- Carga e repetições por série, com sugestão de carga quando houver histórico.
+- **Superset** entre dois exercícios.
+- Cronômetro do treino e do descanso (60, 90, 120 ou 180 s), com som no fim.
+- Nota fixa por exercício (ajuste do banco, pegada) e percepção do dia, de 1 a 5.
+- Aviso de **recorde** e 1RM estimado.
+- Duplicar o último treino e ajustar só o que mudou.
 
-O Meu Treino foi feito para quem quer anotar o treino na academia sem complicação. Você monta seus treinos, registra carga e repetições de cada série, acompanha a evolução e ainda controla cardio, água, dieta e peso corporal. Tudo em um único arquivo HTML, pensado para usar no celular.
+### Organização
 
-## Funcionalidades
+- Meta de treinos por semana, planejamento dos dias e sequência de semanas cumpridas.
+- Sugestão de semana de descarga.
+- Biblioteca por grupo muscular, com exercícios próprios e foto. Sem foto, um bonequinho destaca o músculo.
+- Envio de treino para um amigo por link, e importação do que ele mandar.
 
-### Treino
+## Evolução
 
-- Treinos **Push, Pull, Legs, Upper e Lower**, que você pode **renomear, remover e criar novos**.
-- **Meta de treinos por semana**, sequência de semanas cumpridas e **planejamento da semana** (o treino do dia já abre selecionado).
-- Registro de **carga e repetições por série**, com três tipos: aquecimento, preparatória e trabalho.
-- **Cronômetro de descanso** (60, 90, 120 ou 180 segundos) que avisa quando acaba.
-- **Cronômetro do treino** e média de duração de cada tipo de treino.
-- Nota de 1 a 5 para cada exercício e campo de anotação (conexão muscular, dor, técnica).
-- **Recorde** destacado com um troféu quando você bate sua melhor carga.
-- Botão para **duplicar o último treino** e só ajustar o que mudou.
-- Reordenação dos exercícios arrastando.
-- Faixa da semana com os dias treinados e progresso do dia.
-- Dicas de execução e atalhos para vídeos e fotos de cada exercício.
-- **1RM estimado** de cada exercício e **som** quando o descanso termina.
-- Tela **fica ligada** durante o treino e o cardio.
+- Gráfico de carga por exercício.
+- Histórico treino a treino, comparando com o anterior.
+- Resumo por semana: melhor série, volume e percepção.
 
-### Exercícios
+## Água
 
-- Biblioteca com exercícios para **10 grupos musculares**: peito, costas, ombros, bíceps, tríceps, quadríceps, posterior, glúteos, panturrilha e abdômen.
-- Cadastro de novos exercícios, com a sua própria foto.
-- Sem foto, o exercício mostra um **bonequinho com o músculo trabalhado destacado**.
+- Garrafa que enche conforme você bebe, com botões rápidos e valor livre.
+- Meta diária, histórico e médias.
+- Lembretes opcionais, com intervalo e horário escolhidos por você.
 
-### Evolução
+## Aba Mais
 
-- Gráfico da carga ao longo das semanas para cada exercício.
-- Histórico treino a treino, comparando cada série com a do treino anterior.
-
-### Recordes e volume
-
-- Melhor carga de cada exercício com 1RM estimado.
-- Séries de trabalho por grupo muscular na semana.
-
-### Cardio
-
-- Escolha o tipo (esteira, corrida, caminhada, bicicleta, elíptico ou outro) e inicie o **cronômetro**.
-- **Meta semanal em minutos** e barra de progresso que enche conforme você treina.
-- **Meta semanal em calorias** com a estimativa do que foi gasto.
-- Registro manual para cardio feito sem o cronômetro.
-- **Distância opcional** (km) com cálculo do ritmo (min/km).
-- Histórico com opção de excluir.
-
-### Calendário
-
-- Dias de musculação aparecem preenchidos.
-- Dias de cardio aparecem com uma borda azul.
-- Dias com os dois ficam preenchidos **e** com a borda azul.
-
-### Água
-
-- Garrafa animada que enche conforme você bebe.
-- Meta diária ajustável, botões rápidos (+200, +300, +500, +750 ml) e valor personalizado.
-- Gráfico dos últimos 7 dias.
-
-### Dieta
-
-- Cinco refeições: café da manhã, almoço, lanche, janta e ceia.
-- Base com mais de 50 alimentos e opção de **criar seus próprios** (valores por 100 g).
-- Metas de calorias e macros calculadas pelo seu peso e objetivo (emagrecer, manter ou ganhar massa), ou editadas por você.
-- Copiar as refeições de um dia anterior.
-- **Alimentos favoritos** (estrela) aparecem primeiro na busca, e dá para **salvar refeições** para reutilizar com um toque.
-
-### Peso corporal
-
-- Registro do peso e gráfico da evolução.
-
-### Medidas e fotos
-
-- Cintura, peito, braço, coxa e quadril, com a variação desde o último registro.
-- Fotos de progresso (até 24) com comparação entre a primeira e a última.
-
-### Backup e tema
-
-- Backup em **arquivo .json** (baixe e restaure escolhendo o arquivo) ou em texto, com aviso quando faz 30 dias sem backup.
-- Tema escuro, claro ou automático.
-
-<br>
+| Área | O que tem |
+| --- | --- |
+| **Resumo da semana** | Metas, cargas e recordes, com texto pronto para o WhatsApp |
+| **Resumo do mês** | Treinos, tempo, volume, recordes e peso em um cartão para compartilhar |
+| **Cardio** | Cronômetro ou registro manual, distância, ritmo e metas de minutos e calorias |
+| **Dieta** | Cinco refeições, alimentos próprios, favoritos, refeições salvas e metas de macros |
+| **Calendário** | Dias de musculação e de cardio |
+| **Recordes e volume** | Melhores cargas, séries por músculo e mapa muscular dos últimos 7 dias |
+| **Peso corporal** | Registro, gráfico e tendência |
+| **Medidas e fotos** | Medidas em cm e até 24 fotos de progresso |
+| **Backup** | Salvar e restaurar tudo em arquivo `.json` ou texto |
+| **Tema** | Automático, Escuro, Claro, Rosa, Grafite, Ácido, Violeta e Beast |
 
 <div align="center">
-<img src="agua.png" width="190" alt="Aba Água">
-<img src="dieta.png" width="190" alt="Aba Dieta">
-<img src="calendario.png" width="190" alt="Calendário">
+<br>
+<img src="agua.png" width="200" alt="Aba Água">
+<img src="dieta.png" width="200" alt="Dieta">
+<img src="calendario.png" width="200" alt="Calendário">
 </div>
+
+## Instalar no celular
+
+| Aparelho | Como fazer |
+| --- | --- |
+| **iPhone** (Safari) | Compartilhar, depois **Adicionar à Tela de Início** |
+| **Android** (Chrome) | Menu de três pontos, depois **Adicionar à tela inicial** |
+
+## Seus dados
+
+Tudo fica no navegador do seu aparelho (`localStorage`). Não há conta nem sincronização.
+
+> **Faça backup de vez em quando.** Limpar os dados do navegador ou usar aba anônima apaga o que foi salvo, e o iPhone pode apagar dados de sites parados há muito tempo.
+
+- Para trocar de aparelho, gere um backup e restaure no outro.
+- O espaço é pequeno (cerca de 5 MB), e as fotos são o que mais ocupa.
+
+<details>
+<summary><b>Como as calorias do cardio são estimadas</b></summary>
 
 <br>
 
-## Como os dados são guardados
+`calorias = MET × peso (kg) × tempo (horas)`
 
-Tudo fica salvo **no próprio navegador** (`localStorage`), no aparelho de quem usa.
+| Corrida | Bicicleta | Esteira | Elíptico | Outro | Caminhada |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 9,8 | 7,5 | 7 | 5 | 5 | 3,5 |
 
-- Fechar a aba ou o navegador **não apaga nada**: ao abrir o link de novo, está tudo lá.
-- Os dados são **só de quem usa**. Não existe servidor, conta ou login, e ninguém vê os dados de ninguém.
-- Os dados **não sincronizam** entre aparelhos. Para levar de um para outro, use o **Backup** na aba Mais.
-- Limpar os dados do navegador ou usar aba anônima apaga o que foi salvo.
-- No iPhone (Safari), o sistema pode apagar os dados de sites que ficam muitos dias sem uso. Adicionar o app à **Tela de Início** ajuda a evitar isso.
-- O app pede ao navegador para proteger os dados contra limpeza automática, mas nada substitui o backup.
-- O armazenamento do navegador é pequeno (cerca de 5 MB). Muitas fotos de exercícios podem encher o espaço, e o app avisa quando isso acontece.
+Usa o último peso registrado, ou 70 kg se não houver. É uma aproximação.
 
-## Como as calorias do cardio são estimadas
+</details>
 
-A estimativa usa a fórmula padrão com MET (equivalente metabólico):
+## Para quem programa
+
+HTML, CSS e JavaScript puros, sem bibliotecas externas e sem etapa de build. Para rodar, abra o `index.html` no navegador.
 
 ```
-calorias = MET × peso (kg) × tempo (horas)
+index.html              o app inteiro
+manifest.webmanifest    permite instalar
+sw.js                   funcionamento offline
+*.png                   ícones e imagens deste README
 ```
 
-| Tipo | MET usado |
-| --- | :---: |
-| Corrida | 9,8 |
-| Bicicleta | 7,5 |
-| Esteira | 7 |
-| Elíptico | 5 |
-| Outro | 5 |
-| Caminhada | 3,5 |
+**Publicar no GitHub Pages:** envie os arquivos ao repositório, vá em **Settings → Pages**, escolha a branch `main` e a pasta `/ (root)`.
 
-O peso vem do último registro em **Peso corporal**. Sem nenhum registro, o app usa 70 kg. É uma **base aproximada**: não considera ritmo, inclinação nem batimentos cardíacos. As calorias de cada cardio ficam salvas na hora do registro, então mudar o peso depois não altera o histórico.
-
-## Como publicar no GitHub Pages
-
-1. Crie um repositório no GitHub.
-2. Envie o arquivo `index.html` (e, se quiser, as imagens e este `README.md`).
-3. Vá em **Settings → Pages**.
-4. Em **Branch**, escolha `main` e a pasta `/ (root)`, e salve.
-5. Em alguns minutos o link fica disponível em `https://cauas410.github.io/InevitavelmenteLow/`.
-
-> **Atenção:** no GitHub Pages, todos os projetos do mesmo usuário (`cauas410.github.io`) compartilham o mesmo armazenamento do navegador. Este app usa as chaves `gym1` e `gym1theme`. Se outro projeto seu usar esses mesmos nomes, os dados podem se misturar.
-
-## Como usar no celular como se fosse um app
-
-- **iPhone (Safari):** abra o link, toque em Compartilhar e depois em **Adicionar à Tela de Início**.
-- **Android (Chrome):** abra o link, toque nos três pontinhos e depois em **Adicionar à tela inicial**.
-
-## Como rodar localmente
-
-Não precisa instalar nada. Baixe o `index.html` e abra no navegador.
-
-## Estrutura
-
-```
-.
-├── index.html              # o app inteiro (HTML, CSS e JavaScript)
-├── manifest.webmanifest    # faz o app ser instalável
-├── sw.js                   # faz o app funcionar offline
-├── icon-192.png, icon-512.png, apple-touch-icon.png
-├── *.png                   # imagens usadas neste README
-└── README.md
-```
-
-## Tecnologias
-
-HTML, CSS e JavaScript puros, em um único arquivo. Mais um manifesto e um service worker para instalar e funcionar offline. Sem frameworks, sem bibliotecas externas e sem etapa de build. Os ícones e gráficos são SVG desenhados no próprio código.
+Projetos do mesmo usuário no GitHub Pages compartilham o armazenamento. Este app usa as chaves `gym1`, `gym1theme`, `gym1inst` e `gym1welcome`.
