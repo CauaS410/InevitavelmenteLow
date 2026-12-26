@@ -1,6 +1,6 @@
 {
-  "name": "Meu Treino",
-  "short_name": "Meu Treino",
+  "name": "low",
+  "short_name": "low",
   "description": "Diário de treino: musculação, cardio, água, dieta e peso.",
   "start_url": "./",
   "scope": "./",
